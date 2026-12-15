@@ -2,7 +2,7 @@ module golift.io/cnfg
 
 go 1.24
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 // for tests.
 require github.com/stretchr/testify v1.12.1
